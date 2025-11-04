@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santiago Carrera - Developer Portfolio</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">SC</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Inicio</a></li>
+                <li><a href="#about" class="nav-link">Sobre mí</a></li>
+                <li><a href="#projects" class="nav-link">Proyectos</a></li>
+                <li><a href="#skills" class="nav-link">Habilidades</a></li>
+                <li><a href="#contact" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <canvas id="particlesCanvas"></canvas>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="greeting">Hola, soy</span>
+                <span class="name">Santiago Carrera</span>
+            </h1>
+            <p class="hero-subtitle">Desarrollador Full Stack & Estudiante de Informática</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">Ver Proyectos</a>
+                <a href="#contact" class="btn btn-secondary">Contactar</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre mí</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">Actualmente cursando segundo año de la Licenciatura en Informática y Desarrollo de Software, complementado con formación especializada en desarrollo Frontend incluyendo JavaScript y React.</p>
+                    <p>Me considero una persona que aprende rápido, proactiva y siempre dispuesta a enfrentar nuevos desafíos. Mi pasión por la tecnología me impulsa a crear soluciones prácticas y eficientes, desde aplicaciones web hasta sistemas de gestión empresarial.</p>
+                    <p>Busco constantemente expandir mis conocimientos y aplicarlos en proyectos que generen un impacto real, combinando creatividad técnica con una sólida base en programación.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">2+</div>
+                            <div class="stat-label">Años de Estudio</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">4</div>
+                            <div class="stat-label">Proyectos</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">6+</div>
+                            <div class="stat-label">Tecnologías</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Proyectos Destacados</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-tilt>
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <div class="project-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <h3 class="project-title">Zentra</h3>
+                            <p class="project-description">E-commerce colaborativo con integración de API de pagos y recuperación de contraseñas.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                        </div>
+                        <div class="project-card-back">
+                            <p class="project-details">Proyecto universitario grupal que implementa un sistema completo de comercio electrónico con procesamiento de pagos y gestión de usuarios.</p>
+                            <a href="https://github.com/MatiMartinez0/Zentra" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> Ver Código
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-tilt>
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <div class="project-icon">
+                                <i class="fas fa-car"></i>
+                            </div>
+                            <h3 class="project-title">Bitácora de Vehículos</h3>
+                            <p class="project-description">Sistema de gestión empresarial para registro y seguimiento de vehículos y ocupantes.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                        </div>
+                        <div class="project-card-back">
+                            <p class="project-details">Aplicación empresarial con base de datos completa para administrar flotas de vehículos, incluyendo datos detallados de ocupantes y mantenimiento.</p>
+                            <a href="https://github.com/santicarrera/Bitacora-Vehiculos" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> Ver Código
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-tilt>
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <div class="project-icon">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <h3 class="project-title">Stock de Herramientas</h3>
+                            <p class="project-description">Sistema completo de control de inventario y distribución de herramientas a trabajadores.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                        </div>
+                        <div class="project-card-back">
+                            <p class="project-details">Solución empresarial robusta que permite gestionar inventario, asignaciones y devoluciones de herramientas con trazabilidad completa.</p>
+                            <a href="https://github.com/santicarrera/Stock-de-Herramientas" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> Ver Código
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-tilt>
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <div class="project-icon">
+                                <i class="fas fa-tshirt"></i>
+                            </div>
+                            <h3 class="project-title">Tienda de Ropa</h3>
+                            <p class="project-description">Plataforma web para exhibición de catálogo de productos. En desarrollo activo.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                        </div>
+                        <div class="project-card-back">
+                            <p class="project-details">Sitio web en desarrollo para gestión y visualización de inventario de tienda de ropa, con planes de integración de pagos futuros.</p>
+                            <a href="https://github.com/santicarrera/e-commerce" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> Ver Código
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Habilidades Técnicas</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Backend & Databases</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-java"></i>
+                            <span>Java</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Otros</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-linux"></i>
+                            <span>Linux</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>C++</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Languages Section -->
+            <div class="languages-section">
+                <h3 class="languages-title">Idiomas</h3>
+                <div class="languages-grid">
+                    <div class="language-card">
+                        <div class="language-flag">🇪🇸</div>
+                        <h4 class="language-name">Español</h4>
+                        <p class="language-level">Nativo</p>
+                        <div class="language-bar">
+                            <div class="language-progress" style="width: 100%"></div>
+                        </div>
+                    </div>
+                    <div class="language-card">
+                        <div class="language-flag">🇬🇧</div>
+                        <h4 class="language-name">Inglés</h4>
+                        <p class="language-level">Intermedio (B1) - En curso</p>
+                        <div class="language-bar">
+                            <div class="language-progress" style="width: 50%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-content">
+                <p class="contact-text">¿Interesado en trabajar juntos o simplemente charlar sobre tecnología? No dudes en contactarme.</p>
+                <div class="contact-methods">
+                    <a href="mailto:santiicarreraa@gmail.com" class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <span>santiicarreraa@gmail.com</span>
+                    </a>
+                    <a href="https://github.com/santicarrera" target="_blank" class="contact-card">
+                        <i class="fab fa-github"></i>
+                        <span>github.com/santicarrera</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Santiago Carrera. Diseñado y desarrollado con pasión.</p>
+        </div>
+    </footer>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
