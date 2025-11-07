@@ -320,13 +320,13 @@ section {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 2rem;
-    perspective: 1000px;
 }
 
 .project-card {
     height: 400px;
     position: relative;
     cursor: pointer;
+    perspective: 1000px;
 }
 
 .project-card-inner {
